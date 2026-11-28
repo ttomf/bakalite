@@ -8,7 +8,7 @@ A lightweight, intuitive and open-source alternative client for [Bakaláři](htt
 Try it here: [baka.ttomf.cc](https://baka.ttomf.cc).
 
 > [!TIP]
-> If you just want to test the app, or if you don't have a Bakaláři account, use `bakamock.ttomf.cc` as the URL, and any username and password.
+> If you just want to test the app, or if you don't have a Bakaláři account, put `bakamock.ttomf.cc` in the Bakaláři URL field, and use any username and password.
 > The app will use mock data.
 
 > [!WARNING]
