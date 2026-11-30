@@ -23,6 +23,7 @@ Try it here: [baka.ttomf.cc](https://baka.ttomf.cc).
 - **Marks**: marks sorted by date or subject, with weights, average and local what-if calculations
 - **Homework**: current, after-deadline and closed homework, completion tracking, timeline and attachments
 - **Timetable**: actual and permanent timetable, week navigation, current lesson highlighting, FLEXI layout and bag content changes
+- **Subjects**: view subjects and teachers, and all lessons with their topics and lesson numbers
 
 ### More
 
